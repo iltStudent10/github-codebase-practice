@@ -18,7 +18,7 @@ We will be using Node.js
 1. Clone the repository
 2. Enter the desired repo directory: cd <repo>
 3. Install dependencies: npm install
-4. Run the project: node index.js, OR for a script: npm start
+4. Run the project: node index.js
 
 
 ## Usage Examples
