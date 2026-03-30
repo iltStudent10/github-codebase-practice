@@ -1,0 +1,15 @@
+{
+    "name": "github-codebase-practice",
+    "version": "0.1.0",
+    "description": "A Node.js practice codebase for GitHub",
+    "main": "index.js",
+    "scripts": {
+        "start": "node index.js",
+        "hello": "node index.js hello",
+        "greet": "node index.js greet --name=YourName"},
+    "author": "Michaela",
+    "license": "MIT",
+    "engines": {
+        "node": ">=14"
+    }
+}
