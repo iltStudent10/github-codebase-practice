@@ -21,5 +21,10 @@ if (cmd === "greet") {
     process.exit(0);
 }
 
+if (cmd === "goodbye") {
+    console.log("Goodbye, friend!");
+    process.exit(0);
+}
+
 console.error(`Unknown command: ${cmd}`);
 process.exit(1);

@@ -25,5 +25,9 @@ We will be using Node.js
 
 1. Usage command: node index.js
     a. Expected output: Starter Node.js App
-2. Usage command: node index.js --greet -name=Michaela
+2. Usage command: node index.js hello
+    a. Expected output: Hello, world!
+3. Usage command: node index.js --greet -name=Michaela
     a. Expected output: Hello, Michaela!
+4. Usage commandL node index.js goodbye 
+    a. Expected output: Goodbye, friend!
